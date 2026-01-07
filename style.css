@@ -1,0 +1,138 @@
+/* RESET DASAR */
+* {
+  box-sizing: border-box;
+}
+
+/* AGAR FOOTER BISA DI BAWAH */
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+/* BODY SEBAGAI FLEX CONTAINER */
+body {
+  display: flex;
+  flex-direction: column;
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+}
+
+/* NAVBAR */
+nav {
+  background-color: #00bfff;
+  padding: 15px;
+  text-align: center;
+}
+
+nav h1 {
+  color: white;
+  margin: 0;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 10px 0 0 0;
+}
+
+nav ul li {
+  display: inline;
+  margin: 0 15px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav ul li a:hover {
+  text-decoration: underline;
+}
+
+/* KONTEN UTAMA */
+section {
+  background: white;
+  margin: 30px auto;
+  padding: 30px;
+  width: 80%;
+  border-radius: 5px;
+  flex: 1; /* KUNCI AGAR FOOTER TURUN */
+}
+
+/* FOOTER */
+footer {
+  background-color: #00bfff;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+  margin: 0;
+  padding: 20px;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.stats {
+  display: flex;
+  justify-content: space-around;
+  text-align: center;
+}
+
+.stats span {
+  font-size: 32px;
+  font-weight: bold;
+  color: #007bff;
+}
+
+.timeline {
+  list-style: none;
+  padding-left: 0;
+}
+
+.timeline li {
+  padding: 10px 0;
+  border-left: 3px solid #007bff;
+  padding-left: 15px;
+  margin-left: 10px;
+}
+
+.faq-question {
+  width: 100%;
+  text-align: left;
+  padding: 10px;
+  margin-top: 10px;
+  border: none;
+  background: #007bff;
+  color: white;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.faq-answer {
+  display: none;
+  padding: 10px;
+  background: #e9ecef;
+  border-radius: 4px;
+}
+
